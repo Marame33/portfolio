@@ -81,7 +81,7 @@ a { color: var(--ardoise); text-underline-offset: .2em; }
   color: #fff;
 }
 .accueil :focus-visible { outline-color: #fff; }
-.accueil h1 { font-size: clamp(2.75rem, 9vw, 5.5rem); letter-spacing: -.03em; }
+.accueil h1 { font-size: clamp(2.75rem, 7vw, 5.5rem); letter-spacing: -.03em; }
 .accroche { max-width: 36rem; margin-top: 1.5rem; font-size: 1.35rem; line-height: 1.5; }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2.5rem; }
 .bouton {
@@ -98,12 +98,18 @@ a { color: var(--ardoise); text-underline-offset: .2em; }
 .bouton-clair { background: transparent; color: #fff; }
 .bouton-clair:hover { background: #fff; border-color: #fff; color: var(--nuit); }
 
+/* Photos */
+img { display: block; max-width: 100%; height: auto; border-radius: var(--rayon); }
+.accueil-ligne { display: flex; align-items: center; justify-content: space-between; gap: 3rem; }
+.photo-profil { flex: none; width: 19rem; }
+.photo-bureau { width: 100%; margin-top: 2rem; }
+
 /* Sections numérotées */
 main section:not(.accueil) { padding: 6rem 0; }
 main section:not(.accueil) + section { border-top: 1px solid var(--trait); }
 .grille { display: grid; grid-template-columns: 19rem 1fr; gap: 2rem 3rem; }
 .numero { display: block; margin-bottom: .6rem; color: var(--ardoise); font-size: 1.1rem; letter-spacing: 0; }
-.texte { display: grid; gap: 1rem; max-width: 40rem; font-size: 1.15rem; }
+.texte { display: grid; align-content: start; gap: 1rem; max-width: 40rem; font-size: 1.15rem; }
 
 .parcours { display: grid; gap: 1rem; }
 .parcours li { padding: 1.75rem 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); }
@@ -146,6 +152,7 @@ main section:not(.accueil) + section { border-top: 1px solid var(--trait); }
   .accueil { padding: 4.5rem 0 11rem; background: linear-gradient(to bottom, var(--ardoise) calc(100% - 10rem), var(--clair)); }
   .accroche { font-size: 1.2rem; }
   .grille { grid-template-columns: 1fr; }
+  .photo-bureau { max-width: 19rem; }
   .projet { padding: 2.25rem 1.5rem; }
 
   /* Le bouton n'apparaît que si JavaScript fonctionne */
@@ -157,6 +164,9 @@ main section:not(.accueil) + section { border-top: 1px solid var(--trait); }
 }
 
 @media (max-width: 40rem) {
+  .accueil { padding-top: 2.5rem; }
+  .accueil-ligne { flex-direction: column-reverse; align-items: flex-start; gap: 1.75rem; }
+  .photo-profil { width: 10rem; }
   .competences, .projet-details { grid-template-columns: 1fr; }
   .projet-details { gap: 2rem; margin-top: 2.25rem; }
   .parcours li { padding: 1.5rem; }
