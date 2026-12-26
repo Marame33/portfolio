@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marame NDIAYE | Portfolio</title>
+  <meta name="description" content="Portfolio de Marame NDIAYE, en Licence 3 Informatique appliquée à la gestion, à la recherche d'un premier emploi d'assistante administrative.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="conteneur entete-ligne">
+      <a class="marque" href="#accueil">Marame NDIAYE</a>
+      <button class="bouton-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="menu" aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
+        <a href="#a-propos">À propos</a>
+        <a href="#formation">Formation</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projet">Projet</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section id="accueil" class="accueil">
+      <div class="conteneur">
+        <h1>Marame NDIAYE</h1>
+        <p class="accroche">Je recherche un premier emploi, en priorité comme assistante administrative.</p>
+        <p class="actions">
+          <a class="bouton" href="#contact">Me contacter</a>
+          <a class="bouton bouton-clair" href="#projet">Voir mon projet</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="a-propos">
+      <div class="conteneur grille apparait">
+        <h2><span class="numero" aria-hidden="true">01</span>À propos</h2>
+        <div class="texte">
+          <p>Je suis en Licence 3 Informatique appliquée à la gestion à ISI SUPTECH Dieupeul, après un BTS dans la même spécialité et la même école.</p>
+          <p>Mes compétences portent sur la rédaction administrative, la gestion documentaire et la saisie de données. Je souhaite les mettre en pratique dans un premier emploi.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="formation">
+      <div class="conteneur grille apparait">
+        <h2><span class="numero" aria-hidden="true">02</span>Formation</h2>
+        <ol class="parcours">
+          <li>
+            <p class="date">En cours depuis octobre 2026</p>
+            <h3>Licence 3 Informatique appliquée à la gestion</h3>
+            <p>ISI SUPTECH Dieupeul</p>
+          </li>
+          <li>
+            <p class="date">2025/2026</p>
+            <h3>BTS Informatique Appliquée à la Gestion</h3>
+            <p>ISI SUPTECH Dieupeul</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="competences">
+      <div class="conteneur grille apparait">
+        <h2><span class="numero" aria-hidden="true">03</span>Compétences</h2>
+        <dl class="competences">
+          <div>
+            <dt>Administratif</dt>
+            <dd>Rédaction administrative</dd>
+            <dd>Gestion documentaire</dd>
+          </div>
+          <div>
+            <dt>Données</dt>
+            <dd>Saisie de données</dd>
+            <dd>Analyse de données</dd>
+          </div>
+          <div>
+            <dt>Bureautique</dt>
+            <dd>Word</dd>
+            <dd>PowerPoint</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="projet">
+      <div class="conteneur apparait">
+        <h2><span class="numero" aria-hidden="true">04</span>Projet</h2>
+        <article class="projet">
+          <header>
+            <h3>Séné-Tours</h3>
+            <p>Application de réservation de billets de car et de gestion des plaintes.</p>
+          </header>
+          <div class="projet-details">
+            <div>
+              <h4>Problème</h4>
+              <p>Quand une compagnie de car note les réclamations à la main, une plainte peut se perdre. Un même siège peut aussi être attribué à deux personnes.</p>
+            </div>
+            <div>
+              <h4>Solution</h4>
+              <p>Un seul outil pour les clients et le personnel : le client choisit son siège et reçoit un billet avec un code QR. Chaque plainte a un numéro et un état. Le paiement fonctionne en mode simulation.</p>
+            </div>
+            <div>
+              <h4>Mon rôle</h4>
+              <p>Projet individuel : j'ai réalisé l'ensemble de l'application.</p>
+            </div>
+            <div>
+              <h4>Technologies</h4>
+              <ul class="etiquettes">
+                <li>PHP</li>
+                <li>Laravel</li>
+                <li>MySQL</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="conteneur grille apparait">
+        <h2><span class="numero" aria-hidden="true">05</span>Contact</h2>
+        <div>
+          <p>Vous recrutez ou vous avez une question ? Écrivez-moi par email.</p>
+          <ul class="liens">
+            <li><span>Email</span><a href="mailto:maramelaye61@gmail.com">maramelaye61@gmail.com</a></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/marame-laye-a7a4a2451">Voir mon profil LinkedIn</a></li>
+            <li><span>GitHub</span><a href="https://github.com/Marame33">github.com/Marame33</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <p>Marame NDIAYE</p>
+      <a href="#accueil">Retour en haut</a>
+    </div>
+  </footer>
+</body>
+</html>
