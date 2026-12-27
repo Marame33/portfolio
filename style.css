@@ -73,35 +73,38 @@ a { color: var(--ardoise); text-underline-offset: .2em; }
   cursor: pointer;
 }
 
-/* Accueil : le dégradé ne s'éclaircit que sous le texte,
-   pour que le blanc reste toujours sur une zone foncée */
-.accueil {
-  padding: 7rem 0 15rem;
-  background: linear-gradient(to bottom, var(--ardoise) calc(100% - 14rem), var(--clair));
-  color: #fff;
-}
-.accueil :focus-visible { outline-color: #fff; }
+/* Accueil : fond clair, nom à gauche, photo ronde à droite */
+.accueil { padding: 6rem 0; border-bottom: 1px solid var(--clair); }
 .accueil h1 { font-size: clamp(2.75rem, 7vw, 5.5rem); letter-spacing: -.03em; }
 .accroche { max-width: 36rem; margin-top: 1.5rem; font-size: 1.35rem; line-height: 1.5; }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2.5rem; }
 .bouton {
   padding: .75rem 1.6rem;
-  border: 2px solid #fff;
+  border: 2px solid var(--ardoise);
   border-radius: 99px;
-  background: #fff;
-  color: var(--nuit);
+  background: var(--ardoise);
+  color: #fff;
   font-weight: 600;
   text-decoration: none;
-  transition: background-color .2s, color .2s;
+  transition: background-color .2s, border-color .2s, color .2s;
 }
-.bouton:hover { background: var(--nuit); border-color: var(--nuit); color: #fff; }
-.bouton-clair { background: transparent; color: #fff; }
-.bouton-clair:hover { background: #fff; border-color: #fff; color: var(--nuit); }
+.bouton:hover { background: var(--nuit); border-color: var(--nuit); }
+.bouton-clair { background: transparent; color: var(--ardoise); }
+.bouton-clair:hover { color: #fff; }
 
 /* Photos */
 img { display: block; max-width: 100%; height: auto; border-radius: var(--rayon); }
 .accueil-ligne { display: flex; align-items: center; justify-content: space-between; gap: 3rem; }
-.photo-profil { flex: none; width: 19rem; }
+.photo-profil {
+  flex: none;
+  width: 21rem;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: top;
+  border: .5rem solid var(--clair);
+  border-radius: 50%;
+  box-shadow: 0 1rem 2.5rem rgb(31 51 71 / .18);
+}
 .photo-bureau { width: 100%; margin-top: 2rem; }
 
 /* Sections numérotées */
@@ -154,7 +157,8 @@ main section:not(.accueil) + section { border-top: 1px solid var(--trait); }
 /* Téléphone et tablette */
 @media (max-width: 56rem) {
   main section:not(.accueil) { padding: 4rem 0; }
-  .accueil { padding: 4.5rem 0 11rem; background: linear-gradient(to bottom, var(--ardoise) calc(100% - 10rem), var(--clair)); }
+  .accueil { padding: 4.5rem 0; }
+  .photo-profil { width: 17rem; }
   .accroche { font-size: 1.2rem; }
   .grille { grid-template-columns: 1fr; }
   .photo-bureau { max-width: 19rem; }
@@ -169,9 +173,9 @@ main section:not(.accueil) + section { border-top: 1px solid var(--trait); }
 }
 
 @media (max-width: 40rem) {
-  .accueil { padding-top: 2.5rem; }
+  .accueil { padding: 2.5rem 0 3.5rem; }
   .accueil-ligne { flex-direction: column-reverse; align-items: flex-start; gap: 1.75rem; }
-  .photo-profil { width: 10rem; }
+  .photo-profil { width: 12rem; }
   .competences, .projet-details, .postes div { grid-template-columns: 1fr; }
   .projet-details { gap: 2rem; margin-top: 2.25rem; }
   .parcours li { padding: 1.5rem; }
