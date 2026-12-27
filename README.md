@@ -17,4 +17,4 @@ La police Nunito Sans vient de Google Fonts. Sans connexion, le site utilise une
 
 ## Sections
 
-Accueil, À propos, Formation, Compétences, Projet, Contact.
+Accueil, À propos, Ce que je recherche, Formation, Compétences, Projet, Contact.

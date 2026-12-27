@@ -111,6 +111,11 @@ main section:not(.accueil) + section { border-top: 1px solid var(--trait); }
 .numero { display: block; margin-bottom: .6rem; color: var(--ardoise); font-size: 1.1rem; letter-spacing: 0; }
 .texte { display: grid; align-content: start; gap: 1rem; max-width: 40rem; font-size: 1.15rem; }
 
+.intro { font-size: 1.15rem; }
+.postes { margin-top: 1.5rem; }
+.postes div { display: grid; grid-template-columns: 15rem 1fr; gap: .25rem 2rem; padding: 1.25rem 0; border-top: 1px solid var(--trait); }
+.postes dt { font-weight: 800; line-height: 1.4; }
+
 .parcours { display: grid; gap: 1rem; }
 .parcours li { padding: 1.75rem 2rem; border: 1px solid var(--trait); border-radius: var(--rayon); }
 .date { margin-bottom: .35rem; color: var(--ardoise); font-weight: 600; }
@@ -167,7 +172,7 @@ main section:not(.accueil) + section { border-top: 1px solid var(--trait); }
   .accueil { padding-top: 2.5rem; }
   .accueil-ligne { flex-direction: column-reverse; align-items: flex-start; gap: 1.75rem; }
   .photo-profil { width: 10rem; }
-  .competences, .projet-details { grid-template-columns: 1fr; }
+  .competences, .projet-details, .postes div { grid-template-columns: 1fr; }
   .projet-details { gap: 2rem; margin-top: 2.25rem; }
   .parcours li { padding: 1.5rem; }
 }
